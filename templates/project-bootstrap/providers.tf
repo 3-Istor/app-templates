@@ -10,12 +10,12 @@ terraform {
     }
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "5.28.1"
+      version = "5.30.0"
     }
 
     grafana = {
       source  = "grafana/grafana"
-      version = "~> 4.54.0"
+      version = "~> 4.57.0"
     }
 
     time = {
